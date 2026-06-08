@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="welcome-screen">
+        <h1>Quiz Game Application</h1>
+
+        <p>
+            Test your knowledge with Multiple Choice,
+            Multi Select, and Fill in the Blank questions.
+        </p>
+
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+
+        <div class="quiz-header">
+            <h2 id="question-count"></h2>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+
+        <h3 id="question"></h3>
+
+        <div id="answer-container"></div>
+
+        <button id="next-btn">Next Question</button>
+
+    </div>
+
+    <div id="result-screen" class="hidden">
+
+        <h1>Quiz Completed!</h1>
+
+        <h2 id="score"></h2>
+
+        <h3 id="percentage"></h3>
+
+        <p id="performance"></p>
+
+        <button id="restart-btn">Restart Quiz</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
